@@ -1,0 +1,86 @@
+{
+  "version": "0.2.1",
+  "base_version": "0.2.0",
+  "base_version_doi": "10.5281/zenodo.24405671",
+  "base_archive_sha256": "82978aa632f08e8a3d0c9d93fa3c00590a19d816271e2c84ac45702fadb82fe9",
+  "concept_doi": "10.5281/zenodo.24405659",
+  "editor": "Chu, Chen-Yu",
+  "scope": "Non-blind, targeted AI reinspection of the listed image regions with earlier proposals visible. No new whole-volume review, human verification or expert review.",
+  "position_convention": "Zero-based Unicode codepoint spans in each JSON text string, end excluded. JSON arrays are zero-based. Each bbox is an approximate area [left,top,right,bottom] in pixels from the top left of the cited source at image_size.",
+  "entries": [
+    {
+      "id": "E02",
+      "unit": "f04-l-e01",
+      "json_path": "pages[3].sides[1].extras[0].text",
+      "start": 3,
+      "end": 4,
+      "before": "書",
+      "after": "妄",
+      "candidate": "妄",
+      "decision": "採改",
+      "reason": "右小行第四字上部短點折筆，下部可辨女形，與「書」的多橫及下曰不合。",
+      "source_image": "https://lib.nomfoundation.org/site_media/nom/nlvnpf-0416/large/nlvnpf-0416-125.jpg",
+      "image_sha256": "5f05e414343f42951a3d7340e5112d6fb6c4be67b63de81399b35edf43535638",
+      "image_size": [
+        2000,
+        1689
+      ],
+      "bbox": [
+        586,
+        678,
+        686,
+        1020
+      ]
+    },
+    {
+      "id": "E03",
+      "unit": "f04-l-e01",
+      "json_path": "pages[3].sides[1].extras[0].text",
+      "start": 7,
+      "end": 8,
+      "before": "例",
+      "after": "倒",
+      "candidate": "倒",
+      "decision": "採改",
+      "reason": "右小行末字亻右見至形與直鉤，取「倒」。",
+      "source_image": "https://lib.nomfoundation.org/site_media/nom/nlvnpf-0416/large/nlvnpf-0416-125.jpg",
+      "image_sha256": "5f05e414343f42951a3d7340e5112d6fb6c4be67b63de81399b35edf43535638",
+      "image_size": [
+        2000,
+        1689
+      ],
+      "bbox": [
+        586,
+        678,
+        686,
+        1020
+      ]
+    }
+  ],
+  "retained": [
+    {
+      "id": "E01",
+      "unit": "f04-l-e01",
+      "json_path": "pages[3].sides[1].extras[0].text",
+      "start": 2,
+      "end": 3,
+      "before": "醫",
+      "after": "醫",
+      "candidate": "匡",
+      "decision": "待判",
+      "reason": "匚內上方尚有兩處分離短筆，匡與醫的俗寫尚難區分，暫留舊錄。",
+      "source_image": "https://lib.nomfoundation.org/site_media/nom/nlvnpf-0416/large/nlvnpf-0416-125.jpg",
+      "image_sha256": "5f05e414343f42951a3d7340e5112d6fb6c4be67b63de81399b35edf43535638",
+      "image_size": [
+        2000,
+        1689
+      ],
+      "bbox": [
+        586,
+        678,
+        686,
+        1020
+      ]
+    }
+  ]
+}
